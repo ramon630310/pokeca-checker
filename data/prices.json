@@ -1,3 +1,90 @@
 {
-  "_updated": null
+  "_updated": "2026/03/21 01:40",
+  "SP-FUKUOKA": {
+    "lantoo": 18000
+  },
+  "SP-HIROSHIMA": {
+    "lantoo": 19000
+  },
+  "SP-TOHOKU": {
+    "lantoo": 15000
+  },
+  "SV1": {
+    "lantoo": 490000
+  },
+  "SV6a": {
+    "lantoo": 330000
+  },
+  "SV8": {
+    "lantoo": 300000
+  },
+  "SV7": {
+    "lantoo": 14800
+  },
+  "SV6": {
+    "lantoo": 108000
+  },
+  "SV5M": {
+    "lantoo": 108000
+  },
+  "SV5K": {
+    "lantoo": 124000
+  },
+  "SV4a": {
+    "lantoo": 270000
+  },
+  "SV4K": {
+    "lantoo": 108000
+  },
+  "SV4": {
+    "lantoo": 115000
+  },
+  "SV3a": {
+    "lantoo": 145000
+  },
+  "SV3": {
+    "lantoo": 183000
+  },
+  "SV1a": {
+    "lantoo": 178000
+  },
+  "SV2P": {
+    "lantoo": 132000
+  },
+  "S9b": {
+    "lantoo": 40000
+  },
+  "S10D": {
+    "lantoo": 8800
+  },
+  "SV1V": {
+    "lantoo": 108000
+  },
+  "SV2": {
+    "lantoo": 9000
+  },
+  "S8": {
+    "lantoo": 22200
+  },
+  "S6H": {
+    "lantoo": 35000
+  },
+  "S9": {
+    "lantoo": 11500
+  },
+  "S4": {
+    "lantoo": 155000
+  },
+  "S8b": {
+    "lantoo": 14200
+  },
+  "S7R": {
+    "lantoo": 15500
+  },
+  "S9a": {
+    "lantoo": 10000
+  },
+  "S8a": {
+    "lantoo": 12500
+  }
 }

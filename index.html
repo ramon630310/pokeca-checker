@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ポケカ買取チェッカー｜未開封BOX買取価格比較（2020年〜全シリーズ）</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1>ポケカ買取チェッカー</h1>
+      <p class="subtitle">未開封BOX買取価格比較 ｜ 2020年〜全シリーズ対応</p>
+    </div>
+    <div class="updated-info">
+      最終更新: <span id="last-updated">-</span>
+    </div>
+  </header>
+
+  <div class="controls-bar">
+    <div class="filter-group">
+      <span class="filter-label">シリーズ</span>
+      <div id="series-filters" class="filter-buttons">
+        <button class="filter-btn active" data-series="all">すべて</button>
+        <button class="filter-btn" data-series="S">剣盾(S)</button>
+        <button class="filter-btn" data-series="SV">SV</button>
+        <button class="filter-btn" data-series="SPECIAL">スペシャルBOX</button>
+      </div>
+    </div>
+
+    <div class="filter-group">
+      <span class="filter-label">ショップ</span>
+      <div id="shop-filters" class="filter-buttons shop-filters">
+        <!-- JS で動的生成 -->
+      </div>
+    </div>
+
+    <div class="sort-group">
+      <button id="sort-btn" class="sort-btn active">最高買取順 ↓</button>
+    </div>
+
+    <div class="search-group">
+      <input type="text" id="search-input" placeholder="商品名で検索..." class="search-input" />
+    </div>
+  </div>
+
+  <div class="summary-bar">
+    <span id="item-count">0件</span>表示中
+  </div>
+
+  <div class="table-wrapper">
+    <table id="main-table">
+      <thead>
+        <tr id="table-header">
+          <th class="col-name">商品名</th>
+          <th class="col-series">シリーズ</th>
+          <th class="col-release">発売日</th>
+          <th class="col-retail">定価</th>
+          <th class="col-best">最高買取</th>
+          <th class="col-diff">差益</th>
+          <!-- ショップ列はJSで追加 -->
+        </tr>
+      </thead>
+      <tbody id="table-body">
+        <tr>
+          <td colspan="10" class="loading">データを読み込み中...</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <footer class="site-footer">
+    <p>※ 買取価格は毎日自動更新されます。実際の価格は各ショップの公式サイトでご確認ください。</p>
+    <p>※ 定価は税込み参考価格です。</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "S1H",
+    "name": "剣盾拡張パック「剣」",
+    "series": "S",
+    "release": "2020-01-17",
+    "retail": 5500
+  },
+  {
+    "id": "S1W",
+    "name": "剣盾拡張パック「盾」",
+    "series": "S",
+    "release": "2020-01-17",
+    "retail": 5500
+  },
+  {
+    "id": "S1a",
+    "name": "強化拡張パック「VMAXライジング」",
+    "series": "S",
+    "release": "2020-02-07",
+    "retail": 3300
+  },
+  {
+    "id": "S2",
+    "name": "拡張パック「反撃のれんげき」",
+    "series": "S",
+    "release": "2020-10-16",
+    "retail": 5500
+  },
+  {
+    "id": "S2a",
+    "name": "強化拡張パック「未知の紋章」",
+    "series": "S",
+    "release": "2020-11-27",
+    "retail": 3300
+  },
+  {
+    "id": "S3",
+    "name": "拡張パック「摩天パーフェクト」",
+    "series": "S",
+    "release": "2021-01-22",
+    "retail": 5500
+  },
+  {
+    "id": "S3a",
+    "name": "強化拡張パック「はじまりの休日」",
+    "series": "S",
+    "release": "2021-02-05",
+    "retail": 3300
+  },
+  {
+    "id": "S4",
+    "name": "拡張パック「蒼空ストリーム」",
+    "series": "S",
+    "release": "2021-07-09",
+    "retail": 5500
+  },
+  {
+    "id": "S4a",
+    "name": "強化拡張パック「双璧のファイター」",
+    "series": "S",
+    "release": "2021-08-20",
+    "retail": 3300
+  },
+  {
+    "id": "S5a",
+    "name": "強化拡張パック「爆炎ウォーカー」",
+    "series": "S",
+    "release": "2021-04-23",
+    "retail": 3300
+  },
+  {
+    "id": "S5I",
+    "name": "拡張パック「一撃マスター」",
+    "series": "S",
+    "release": "2021-01-22",
+    "retail": 5500
+  },
+  {
+    "id": "S5R",
+    "name": "拡張パック「連撃マスター」",
+    "series": "S",
+    "release": "2021-01-22",
+    "retail": 5500
+  },
+  {
+    "id": "S6a",
+    "name": "強化拡張パック「おとぎの国」",
+    "series": "S",
+    "release": "2021-10-22",
+    "retail": 3300
+  },
+  {
+    "id": "S6H",
+    "name": "拡張パック「フュージョンアーツ」",
+    "series": "S",
+    "release": "2021-09-24",
+    "retail": 5500
+  },
+  {
+    "id": "S7D",
+    "name": "拡張パック「摩天パーフェクト」",
+    "series": "S",
+    "release": "2022-01-14",
+    "retail": 5500
+  },
+  {
+    "id": "S7R",
+    "name": "拡張パック「スターバース」",
+    "series": "S",
+    "release": "2021-12-03",
+    "retail": 5500
+  },
+  {
+    "id": "S8",
+    "name": "拡張パック「VSTARユニバース」",
+    "series": "S",
+    "release": "2022-12-02",
+    "retail": 5500
+  },
+  {
+    "id": "S8a",
+    "name": "強化拡張パック「ダークファンタズマ」",
+    "series": "S",
+    "release": "2022-04-08",
+    "retail": 3300
+  },
+  {
+    "id": "S8b",
+    "name": "強化拡張パック「ポケモンGOコレクション」",
+    "series": "S",
+    "release": "2022-06-17",
+    "retail": 3300
+  },
+  {
+    "id": "S9",
+    "name": "拡張パック「タイムゲイザー」",
+    "series": "S",
+    "release": "2022-02-25",
+    "retail": 5500
+  },
+  {
+    "id": "S9a",
+    "name": "強化拡張パック「バトルリージョン」",
+    "series": "S",
+    "release": "2022-03-25",
+    "retail": 3300
+  },
+  {
+    "id": "S9b",
+    "name": "強化拡張パック「ロストアビス」",
+    "series": "S",
+    "release": "2022-07-15",
+    "retail": 3300
+  },
+  {
+    "id": "S10",
+    "name": "拡張パック「スペースジャグラー」",
+    "series": "S",
+    "release": "2022-02-25",
+    "retail": 5500
+  },
+  {
+    "id": "S10a",
+    "name": "強化拡張パック「キャプチャーアロマ」",
+    "series": "S",
+    "release": "2022-10-21",
+    "retail": 3300
+  },
+  {
+    "id": "S10b",
+    "name": "強化拡張パック「ポケモンカード151」",
+    "series": "S",
+    "release": "2023-06-16",
+    "retail": 3300
+  },
+  {
+    "id": "S10D",
+    "name": "拡張パック「白熱のアルカナ」",
+    "series": "S",
+    "release": "2022-10-21",
+    "retail": 5500
+  },
+  {
+    "id": "S11",
+    "name": "拡張パック「インクルージョン」",
+    "series": "S",
+    "release": "2023-01-20",
+    "retail": 5500
+  },
+  {
+    "id": "SV1",
+    "name": "拡張パック「スカーレット」",
+    "series": "SV",
+    "release": "2023-01-20",
+    "retail": 5500
+  },
+  {
+    "id": "SV1V",
+    "name": "拡張パック「バイオレット」",
+    "series": "SV",
+    "release": "2023-01-20",
+    "retail": 5500
+  },
+  {
+    "id": "SV1a",
+    "name": "強化拡張パック「トリプレットビート」",
+    "series": "SV",
+    "release": "2023-03-10",
+    "retail": 3300
+  },
+  {
+    "id": "SV2",
+    "name": "拡張パック「スノーハザード」",
+    "series": "SV",
+    "release": "2023-04-14",
+    "retail": 5500
+  },
+  {
+    "id": "SV2P",
+    "name": "拡張パック「クレイバースト」",
+    "series": "SV",
+    "release": "2023-04-14",
+    "retail": 5500
+  },
+  {
+    "id": "SV2a",
+    "name": "強化拡張パック「ポケモンカード151」",
+    "series": "SV",
+    "release": "2023-06-16",
+    "retail": 3300
+  },
+  {
+    "id": "SV3",
+    "name": "拡張パック「黒炎の支配者」",
+    "series": "SV",
+    "release": "2023-07-28",
+    "retail": 5500
+  },
+  {
+    "id": "SV3a",
+    "name": "強化拡張パック「レイジングサーフ」",
+    "series": "SV",
+    "release": "2023-09-22",
+    "retail": 3300
+  },
+  {
+    "id": "SV4",
+    "name": "拡張パック「古代の咆哮」",
+    "series": "SV",
+    "release": "2023-10-27",
+    "retail": 5500
+  },
+  {
+    "id": "SV4K",
+    "name": "拡張パック「未来の一閃」",
+    "series": "SV",
+    "release": "2023-10-27",
+    "retail": 5500
+  },
+  {
+    "id": "SV4a",
+    "name": "強化拡張パック「シャイニートレジャーex」",
+    "series": "SV",
+    "release": "2023-12-01",
+    "retail": 3300
+  },
+  {
+    "id": "SV5K",
+    "name": "拡張パック「ワイルドフォース」",
+    "series": "SV",
+    "release": "2024-01-26",
+    "retail": 5500
+  },
+  {
+    "id": "SV5M",
+    "name": "拡張パック「サイバージャッジ」",
+    "series": "SV",
+    "release": "2024-01-26",
+    "retail": 5500
+  },
+  {
+    "id": "SV5a",
+    "name": "強化拡張パック「クリムゾンヘイズ」",
+    "series": "SV",
+    "release": "2024-03-22",
+    "retail": 3300
+  },
+  {
+    "id": "SV6",
+    "name": "拡張パック「ナイトワンダラー」",
+    "series": "SV",
+    "release": "2024-06-07",
+    "retail": 5500
+  },
+  {
+    "id": "SV6a",
+    "name": "強化拡張パック「テラスタルフェスex」",
+    "series": "SV",
+    "release": "2024-06-28",
+    "retail": 3300
+  },
+  {
+    "id": "SV7",
+    "name": "拡張パック「楽園ドラゴーナ」",
+    "series": "SV",
+    "release": "2024-07-19",
+    "retail": 5500
+  },
+  {
+    "id": "SV7a",
+    "name": "強化拡張パック「スターターデッキ&ビルドセット」",
+    "series": "SV",
+    "release": "2024-09-13",
+    "retail": 3300
+  },
+  {
+    "id": "SV8",
+    "name": "拡張パック「超電ブレイカー」",
+    "series": "SV",
+    "release": "2024-09-13",
+    "retail": 5500
+  },
+  {
+    "id": "SV8a",
+    "name": "強化拡張パック「フェアリーフォース」",
+    "series": "SV",
+    "release": "2024-10-18",
+    "retail": 3300
+  },
+  {
+    "id": "SV9",
+    "name": "拡張パック「ジャンボパック第1弾」",
+    "series": "SV",
+    "release": "2025-01-17",
+    "retail": 5500
+  },
+  {
+    "id": "SV9a",
+    "name": "強化拡張パック「エクストラレギュレーションBOX」",
+    "series": "SV",
+    "release": "2025-01-17",
+    "retail": 3300
+  },
+  {
+    "id": "SV10",
+    "name": "拡張パック「メガニウムex」",
+    "series": "SV",
+    "release": "2025-03-07",
+    "retail": 5500
+  },
+  {
+    "id": "SV10a",
+    "name": "強化拡張パック「バウンティブラスター」",
+    "series": "SV",
+    "release": "2025-03-28",
+    "retail": 3300
+  },
+  {
+    "id": "SP-TOHOKU",
+    "name": "スペシャルBOX「トウホク」",
+    "series": "SPECIAL",
+    "release": "2023-07-15",
+    "retail": 2090
+  },
+  {
+    "id": "SP-HIROSHIMA",
+    "name": "スペシャルBOX「ヒロシマ」",
+    "series": "SPECIAL",
+    "release": "2023-07-15",
+    "retail": 2090
+  },
+  {
+    "id": "SP-FUKUOKA",
+    "name": "スペシャルBOX「フクオカ」",
+    "series": "SPECIAL",
+    "release": "2023-07-15",
+    "retail": 2090
+  }
+]
